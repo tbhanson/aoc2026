@@ -83,3 +83,11 @@
      answer-Q1-small
      (* 76 57 43))
     ))
+
+; Q1 real
+;; (let ([answer-Q1-real
+;;        (question-one-product
+;;         (open-input-file "test-data/input-day1-1.txt"))])
+;;   (check-equal?
+;;    answer-Q1-real
+;;    (* 76 57 43)))
